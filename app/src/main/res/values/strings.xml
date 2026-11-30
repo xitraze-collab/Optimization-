@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Оптимиз</string>
+    <string name="shizuku_gate_title">Подключение Shizuku</string>
+    <string name="shizuku_gate_subtitle">Для системного антилага, приоритета CPU и плавного FPS без рут-прав требуется доступ Shizuku.</string>
+    <string name="shizuku_status_checking">Проверка службы Shizuku…</string>
+    <string name="shizuku_status_not_installed">Приложение Shizuku не установлено</string>
+    <string name="shizuku_status_not_running">Служба Shizuku не запущена</string>
+    <string name="shizuku_status_permission_needed">Требуется разрешение Shizuku</string>
+    <string name="shizuku_status_granted">Shizuku активен и готов</string>
+    <string name="btn_grant_shizuku">Выдать разрешение Shizuku</string>
+    <string name="btn_open_shizuku">Открыть Shizuku</string>
+    <string name="btn_install_shizuku">Установить Shizuku</string>
+    <string name="btn_recheck_shizuku">Проверить снова</string>
+    <string name="dashboard_title">ОПТИМИЗ</string>
+    <string name="dashboard_subtitle">Игровой антилаг на базе Shizuku</string>
+    <string name="section_antilag_title">Три функции Антилаг</string>
+    <string name="btn_activate_all">Активировать всё</string>
+    <string name="btn_all_active">Всё активно</string>
+    <string name="antilag_1_title">Антилаг сети и отклика</string>
+    <string name="antilag_1_desc">Убирает задержку касаний и анимаций, отключает фоновое сканирование Wi-Fi и переводит игру в активный режим.</string>
+    <string name="antilag_2_title">Плавный FPS и графика</string>
+    <string name="antilag_2_desc">Включает игровой режим высокой производительности, фиксирует частоты и оптимизирует профиль компиляции.</string>
+    <string name="antilag_3_title">Очистка ОЗУ и приоритет</string>
+    <string name="antilag_3_desc">Останавливает фоновые процессы, очищает системный кэш и снимает энергосбережение для игры.</string>
+    <string name="launch_section_label">Выбор версии игры</string>
+    <string name="btn_launch_free_fire">Free Fire</string>
+    <string name="btn_launch_free_fire_max">Free Fire MAX</string>
+    <string name="game_installed">Готово к запуску</string>
+    <string name="game_not_installed">Не установлена</string>
+    <string name="dialog_install_game_title">%1$s не найдена</string>
+    <string name="dialog_install_game_msg">Игра %1$s (%2$s) не установлена на этом устройстве. Открыть страницу в Google Play?</string>
+    <string name="btn_open_play_store">Открыть Google Play</string>
+    <string name="btn_cancel">Отмена</string>
+</resources>

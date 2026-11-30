@@ -1,0 +1,6 @@
+{
+  "name": "Оптимиз",
+  "description": "Игровой оптимизатор и антилаг на базе Shizuku для плавной игры в Free Fire и Free Fire MAX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
